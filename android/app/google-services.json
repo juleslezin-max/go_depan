@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912999966406",
+    "project_id": "godepan-b0dc1",
+    "storage_bucket": "godepan-b0dc1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912999966406:android:cdf0c0a67024bbbc61d9c7",
+        "android_client_info": {
+          "package_name": "com.example.go_depan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIS5JN6TmrE3zJdmcKzaP-S2dmWSVr1N4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
